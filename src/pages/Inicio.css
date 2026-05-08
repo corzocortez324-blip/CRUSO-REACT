@@ -1,0 +1,18 @@
+/* Inicio Page Styles */
+.pagina-inicio {
+  min-height: 100vh;
+  background-color: var(--gray-light);
+  padding-bottom: 5rem;
+}
+
+.contenedor-principal {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+@media (max-width: 768px) {
+  .contenedor-principal {
+    padding: 1.5rem 0.75rem;
+  }
+}

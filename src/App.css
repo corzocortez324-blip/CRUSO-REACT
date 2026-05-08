@@ -1,0 +1,5 @@
+/* App.jsx Global Styles */
+.app-container {
+  min-height: 100vh;
+  background-color: var(--gray-light);
+}
